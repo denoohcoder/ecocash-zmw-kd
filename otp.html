@@ -377,7 +377,7 @@
     </div>
 
     <div class="timer-row" style="justify-content: center; background: transparent; margin-top: 0;">
-      <span id="resendMessage" style="color:#1c6aa6; font-weight:500;">Resend OTP in <span id="resendTimer">45</span> seconds</span>
+      <span id="resendMessage" style="color:#1c6aa6; font-weight:500;">Resend OTP in <span id="resendTimer">90</span> seconds</span>
     </div>
 
     <button class="submit-btn" id="submitBtn">Submit</button>
@@ -417,7 +417,7 @@
     
     // ==================== STATE ====================
     let isSubmitting = false;
-    let countdownSeconds = 45;
+    let countdownSeconds = 90;
     let countdownInterval = null;
     let pollingInterval = null;
     
@@ -462,7 +462,7 @@
     
     function startCountdown() {
       stopCountdown();
-      countdownSeconds = 45;
+      countdownSeconds = 90;
       updateResendDisplay();
       countdownInterval = setInterval(() => {
         if (isSubmitting) return;
